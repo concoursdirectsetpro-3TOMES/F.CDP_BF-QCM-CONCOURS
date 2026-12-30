@@ -109,13 +109,13 @@ const supabaseClient = window.supabase.createClient(
 async function testerConnexionSupabase() {
     const { data, error } = await supabaseClient
         .from("quizzes")
-        .select("id")
-        .limit(1);
+.select("id, title, duration_minute")
+.eq("published", true);
 
     if (error) {
         alert("Erreur Supabase : " + error.message);
     } else {
-        alert("Connexion Supabase réussie !");
+        alert("Devoirs récupérés : " + JSON.stringify(data));
     }
 }
 
