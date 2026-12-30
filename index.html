@@ -51,7 +51,8 @@
     <article class="card">
       <h3>Bientôt disponible</h3>
       <div class="meta">Actualités, sciences, mathématiques, psychotechniques…
-Contactez-nous sur WhatsApp au +226 74340310 pour vous inscrire facilement sur notre PLATEFORME DES DOCUMENTS (3TOMES) DES CONCOURS DIRECTS ET PROFESSIONNELS</div>
+  
+        Contactez-nous sur WhatsApp au +226 74340310 pour vous inscrire facilement sur notre PLATEFORME DES DOCUMENTS (3TOMES) DES CONCOURS DIRECTS ET PROFESSIONNELS</div>
       <button class="btn secondary" disabled>À venir</button>
     </article>
   </div>
@@ -75,6 +76,7 @@ Contactez-nous sur WhatsApp au +226 74340310 pour vous inscrire facilement sur n
 </section>
 
 <footer>© F.CDP_BF — Plateforme de formation en ligne</footer>
+  <footer>By © DOULGOSS</footer>
 
 <script>
 const questions=[
@@ -93,7 +95,7 @@ function finish(){clearInterval(interval);let score=questions.reduce((s,x,k)=>s+
 function restart(){startQuiz()} function showHome(){document.getElementById("result").classList.add("hidden");document.getElementById("home").classList.remove("hidden");document.getElementById("devoirs").classList.remove("hidden");window.scrollTo({top:0,behavior:"smooth"})}
 </script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://unpkg.com/@supabase/supabase-js@2"></script>
 
 <script>
   alert("Le bloc Supabase est exécuté !");
