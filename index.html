@@ -103,20 +103,18 @@ window.supabase.createClient(
     SUPABASE_URL,
     SUPABASE_KEY
 );
-  async function 
-  testerConnexionSupabase() {
-    const { data, error } = 
-  await supabaseClient
+  async function testerConnexionSupabase() {
+    const { data, error } = await supabaseClient
         .from("quizzes")
         .select("id")
         .limit(1);
 
     if (error) {
-        console.error("Erreur Supabase :", error.message);
+        alert("Erreur Supabase : " + error.message);
     } else {
-        console.log("Connexion Supabase réussie !");
+        alert("Connexion Supabase réussie !");
     }
-}
+  }
 testerConnexionSupabase();
 </script>
 </body>
